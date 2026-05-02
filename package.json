@@ -1,0 +1,12 @@
+{
+  "name": "evento-igreja",
+  "version": "1.0.0",
+  "description": "Sistema de inscrição e pagamento para evento da igreja",
+  "private": true,
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
